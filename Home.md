@@ -1,0 +1,1 @@
+http://aosn.github.io/#!/workshop/2-deeplearning.md
