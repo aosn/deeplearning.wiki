@@ -22,6 +22,5 @@ https://github.com/aosn/java8/wiki/Discussions
 ## 提案欄
 
 * [Java パフォーマンス](http://www.oreilly.co.jp/books/9784873117188/) (2015) (m, L)
-* [実践ドメイン駆動設計](http://www.amazon.co.jp/dp/479813161X) (2015) 
-
+* [関数型オブジェクト指向AI プログラミング―Scala による人工知能の実装](http://www.amazon.co.jp/dp/4864874336/) (2015) (L)
 
