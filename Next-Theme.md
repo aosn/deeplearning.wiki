@@ -23,4 +23,4 @@ https://github.com/aosn/java8/wiki/Discussions
 
 * [Java パフォーマンス](http://www.oreilly.co.jp/books/9784873117188/) (2015) (m, L)
 * [関数型オブジェクト指向AI プログラミング―Scala による人工知能の実装](http://www.amazon.co.jp/dp/4864874336/) (2015) (L)
-
+* [RaspberryPiで学ぶ ARMデバイスドライバープログラミング](http://www.amazon.co.jp/dp/488337940X/) (2015) (M)
