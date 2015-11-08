@@ -15,6 +15,10 @@
 
 https://github.com/aosn/java8/wiki/Discussions
 
+## 意見
+
+* 今度はプログラミングがいい！(L)
+
 ## 提案欄
 
 * [Java パフォーマンス](http://www.oreilly.co.jp/books/9784873117188/) (2015) (m, L)
