@@ -18,6 +18,6 @@ https://github.com/aosn/java8/wiki/Discussions
 ## 提案欄
 
 * [Java パフォーマンス](http://www.oreilly.co.jp/books/9784873117188/) (2015) (m, L)
-* [実践ドメイン駆動設計](http://www.amazon.co.jp/%E5%AE%9F%E8%B7%B5%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E8%A8%AD%E8%A8%88-Object-Oriented-Selection-%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%8E%E3%83%B3/dp/479813161X) (2015) 
+* [実践ドメイン駆動設計](http://www.amazon.co.jp/dp/479813161X) (2015) 
 
 
