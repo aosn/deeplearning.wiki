@@ -28,4 +28,4 @@ https://github.com/aosn/java8/wiki/Discussions
 * [Caffeをはじめよう――深層学習による画像解析の実践](http://www.oreilly.co.jp/books/9784873117454/) (2015) (M)
 * [ビヨンド ソフトウェア アーキテクチャ](http://www.amazon.co.jp/dp/4798139629) (2015) (m)
 * [Kotlin in Action (MEAP)](https://www.manning.com/books/kotlin-in-action) (2015-2016) (m)
-* [Gradle 徹底入門](http://www.amazon.co.jp/dp/4798136433/) (2015) (m)
+* [Gradle 徹底入門](http://www.amazon.co.jp/dp/4798136433/) (2014) (m)
