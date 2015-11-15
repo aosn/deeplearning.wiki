@@ -47,3 +47,6 @@ https://github.com/aosn/java8/wiki/Discussions
 
 ### Java, Groovy
 * [Gradle 徹底入門](http://www.amazon.co.jp/dp/4798136433/) (2014) (m)
+
+### Haskell
+* [すごいHaskellたのしく学ぼう](http://www.amazon.co.jp/dp/4274068854) (2012) (L)
