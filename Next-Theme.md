@@ -50,3 +50,9 @@ https://github.com/aosn/java8/wiki/Discussions
 
 ### Haskell
 * [すごいHaskellたのしく学ぼう](http://www.amazon.co.jp/dp/4274068854) (2012) (L)
+
+## 投票結果
+
+http://www.amazon.co.jp/dp/4798136433/
+
+[Gradle 徹底入門](http://www.amazon.co.jp/dp/4798136433/) に決定！
