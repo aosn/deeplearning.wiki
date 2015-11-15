@@ -18,6 +18,7 @@ https://github.com/aosn/java8/wiki/Discussions
 ## 意見
 
 * 今度はプログラミングがいい！(L)
+* Docker やりたい (a)
 
 ## 提案欄
 
