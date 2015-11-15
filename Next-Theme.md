@@ -26,5 +26,5 @@ https://github.com/aosn/java8/wiki/Discussions
 * [関数型オブジェクト指向AI プログラミング―Scala による人工知能の実装](http://www.amazon.co.jp/dp/4864874336/) (2015) (H)
 * [RaspberryPiで学ぶ ARMデバイスドライバープログラミング](http://www.amazon.co.jp/dp/488337940X/) (2015) (M)
 * [Caffeをはじめよう――深層学習による画像解析の実践](http://www.oreilly.co.jp/books/9784873117454/) (2015) (M)
-* [ビヨンド ソフトウェア アーキテクチャ](http://www.amazon.co.jp/dp/4798139629) (2015) (M)
-* [Kotlin in Action (MEAP)](https://www.manning.com/books/kotlin-in-action) (2015-2016) (M)
+* [ビヨンド ソフトウェア アーキテクチャ](http://www.amazon.co.jp/dp/4798139629) (2015) (m)
+* [Kotlin in Action (MEAP)](https://www.manning.com/books/kotlin-in-action) (2015-2016) (m)
